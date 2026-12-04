@@ -1,0 +1,476 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Honeyaaaaaa🎀</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fff0f5;
+    color: #754457;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+header {
+    padding: 20px;
+    background: #f8dce7;
+}
+
+nav a {
+    color: #754457;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    padding: 90px 15px;
+    background: #fce4ec;
+}
+
+h1 {
+    font-size: 45px;
+    margin: 20px;
+    color: #c46b8a;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #bd718c;
+}
+
+p {
+    line-height: 1.8;
+}
+
+button {
+    background: #d98da8;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin: 15px;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #b75d80;
+}
+
+section {
+    padding: 55px 15px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 650px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #e9b9ca;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.gallery img:nth-child(even) {
+    transform: rotate(3deg);
+}
+
+.memory {
+    background: #fff9fb;
+    padding: 18px;
+    margin: 12px auto;
+    max-width: 500px;
+    border-radius: 15px;
+}
+
+#surprise, #secret {
+    display: none;
+    margin-top: 20px;
+    font-size: 20px;
+    color: #bd547e;
+}
+
+footer {
+    padding: 25px;
+    background: #f8dce7;
+}
+/* FLOATING BOWS */
+.floating-bow {
+    position: fixed;
+    font-size: 35px;
+    animation: floatBow 4s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.bow1 { top: 10%; left: 5%; }
+.bow2 { top: 30%; right: 5%; animation-delay: 1s; }
+.bow3 { bottom: 15%; left: 8%; animation-delay: 2s; }
+.bow4 { bottom: 20%; right: 10%; animation-delay: 3s; }
+
+@keyframes floatBow {
+    0%, 100% { transform: translateY(0) rotate(-10deg); }
+    50% { transform: translateY(-25px) rotate(10deg); }
+}
+
+/* LOVE BUTTON */
+.love-btn {
+    display: block;
+    margin: 35px auto;
+    padding: 15px 25px;
+    background: #e8a6bd;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+/* POPUP LOVE MESSAGE */
+#lovePopup {
+    position: fixed;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    background: #fff0f5;
+    color: #c45c83;
+    padding: 25px;
+    border-radius: 25px;
+    font-size: 27px;
+    font-weight: bold;
+    text-align: center;
+    z-index: 1000;
+    pointer-events: none;
+}
+
+#lovePopup.show {
+    animation: popLove 2s ease forwards;
+}
+
+@keyframes popLove {
+    0% { transform: translate(-50%, -50%) scale(0); }
+    20% { transform: translate(-50%, -50%) scale(1.2); }
+    40% { transform: translate(-50%, -50%) scale(1); }
+    80% { opacity: 1; }
+    100% { transform: translate(-50%, -70%) scale(0.8); opacity: 0; }
+}
+
+/* CONFETTI */
+.confetti {
+    position: fixed;
+    top: -15px;
+    z-index: 999;
+    pointer-events: none;
+    animation: fall 3s linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(105vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>୨୧ A Little Birthday Scrapbook ୨୧</h2>
+    <nav>
+        <a href="#letter">Letter</a>
+        <a href="#gallery">Photos</a>
+        <a href="#memories">Memories</a>
+        <a href="#secret">Secret</a>
+    </nav>
+</header>
+
+<!-- HOME PAGE -->
+<div class="hero">
+    <h1>Happy Birthday, Babyyy! 🎀</h1>
+    <p>
+        To my favourite girl in the entire universe.
+        Today is all about YOU! 💗
+    </p>
+    <a href="#letter">
+        <button>Open Your Surprise ♡</button>
+    </a>
+</div>
+
+<!-- BIRTHDAY LETTER -->
+<section id="letter">
+    <h2>💌 A Letter For You</h2>
+
+    <div class="card">
+        <h3>My Dearest darling,</h3>
+        <br>
+
+        <p>
+            Happy Birthday to the most amazing girl!
+            I am so lucky to have you in my life.
+        </p>
+
+        <p>
+            Thank you for all the laughs, silly
+            conversations, crazy memories and
+            unforgettable moments.
+        </p>
+
+        <p>
+            I hope your days ahead are filled with lotssss of usss and the chaos
+             and i hope you know how much i cherish you<3
+        </p>
+
+        <p>
+            Never change ilysm
+        </p>
+
+        <br>
+        <h3>Love you forever! ♡</h3>
+    </div>
+</section>
+
+<!-- PHOTO GALLERY -->
+<section id="gallery">
+    <h2>📸 Our Little Memories</h2>
+
+    <div class="gallery">
+         <img src="./photo1.jpeg" alt="Memory 1">
+          <img src="./photo2.jpeg" alt="Memory 2">
+         <img src="./photo3.jpeg" alt="Memory 3">
+          <img src="./photo4.jpeg" alt="Memory 4">
+         <img src="./photo5.jpeg" alt="Memory 5">
+          <img src="./photo6.jpeg" alt="Memory 6">
+   </div>
+</section>
+
+<!-- FUNNY MEMORIES -->
+<section id="memories">
+    <h2>😂 Our Crazy Memories</h2>
+
+    <div class="memory">
+        <h3>Memory 1 💗</h3>
+        <p>The first dandiya nightss we went together with the gang?</p>
+    </div>
+
+    <div class="memory">
+        <h3>Memory 2 🎀</h3>
+        <p>The impromptu meeting and twinning and we clicking soooo many picsss!</p>
+    </div>
+
+    <div class="memory">
+        <h3>Memory 3 ✨</h3>
+        <p>the only pic i have of you n jyo togetherrr!</p>
+    </div>
+    <div class="memory">
+        <h3>Memory 4 ✨</h3>
+        <p>Your 2025 diwali pic which i first fell in love with</p>
+    </div>
+     <div class="memory">
+        <h3>Memory 5 ✨</h3>
+        <p>you devi n rabbit in looking good in the best way possible<3</p>
+    </div>
+    <div class="memory">
+        <h3>Memory 6 ✨</h3>
+        <p>the recent cafe hoppingggg hehe!</p>
+    </div>
+
+
+
+</section>
+
+<!-- REASONS -->
+<section>
+    <h2>💗 Reasons Why You're Special</h2>
+
+    <div class="card">
+        <p>♡ You alwayss got my back</p>
+        <p>♡ The way you smile.</p>
+        <p>♡ The random meetups we do always</p>
+        <p>♡ You're someone I can always count on and ily</p>
+        <p>♡ You're simply YOU</p>
+    </div>
+</section>
+
+<!-- SURPRISE -->
+<section>
+    <h2>🎁 A Little Surprise!</h2>
+
+    <button onclick="showSurprise()">
+        Click Me! 💗
+    </button>
+
+    <div id="surprise">
+        SURPRISEEEE!! 🎉
+
+        <p>
+            You're one of the best things
+            that ever happened to me.
+
+            My ride or die! 💕
+        </p>
+    </div>
+</section>
+<div class="music">
+    <h2>🎶 A Song For You</h2>
+    <audio controls>
+        <source src="my love.mp3" type="audio/mpeg">
+    </audio>
+</div>
+
+<!-- SECRET MESSAGE -->
+<section id="secret">
+    <h2>🤫 One Last Secret</h2>
+
+    <button onclick="showSecret()">
+        Open Your Secret Message ♡
+    </button>
+
+    <div id="secret">
+        No matter what happens,
+        you'll always have me
+
+        Here's to a million more memories
+        together. Love you endlessly! 💗
+    </div>
+</section>
+
+<footer>
+    Made with lots of love and bows 🎀
+    <p>Happy Birthday honeyaaaaaaaaaa! ♡</p>
+</footer>
+
+<script>
+
+// CHANGE THE DATE TO HER BIRTHDAY
+// Format: YYYY-MM-DD
+let birthday = new Date("2026-12-25T00:00:00");
+
+function updateCountdown() {
+
+    let now = new Date();
+
+    let target = new Date(birthday);
+
+    if (target < now) {
+        target.setFullYear(target.getFullYear() + 1);
+    }
+
+    let diff = target - now;
+
+    let days = Math.floor(diff / (1000 * 60 * 60 * 24));
+
+    let hours = Math.floor(
+        (diff / (1000 * 60 * 60)) % 24
+    );
+
+    let minutes = Math.floor(
+        (diff / (1000 * 60)) % 60
+    );
+
+    let seconds = Math.floor(
+        (diff / 1000) % 60
+    );
+
+    document.getElementById("countdown").innerHTML =
+        days + " Days " +
+        hours + " Hours " +
+        minutes + " Minutes " +
+        seconds + " Seconds 💗";
+}
+
+setInterval(updateCountdown, 1000);
+updateCountdown();
+
+// SURPRISE BUTTON
+function showSurprise() {
+    document.getElementById("surprise").style.display = "block";
+    alert("HAPPY BIRTHDAY BESTIEEE!! 🎂💗");
+}
+
+// SECRET MESSAGE
+function showSecret() {
+    document.getElementById("secret").style.display = "block";
+}
+
+</script>
+<!-- FLOATING BOWS -->
+<div class="floating-bow bow1">🎀</div>
+<div class="floating-bow bow2">🎀</div>
+<div class="floating-bow bow3">🎀</div>
+<div class="floating-bow bow4">🎀</div>
+<script>
+function showLove() {
+
+    let messages = [
+        "HAPPY BIRTHDAY AMORE<3💗",
+        "MY FAVOURITE PERSON 🎀",
+        "RIDE OR DIE FOREVER 🥹",
+        "YOU ARE MY HAPPY PLACE 💕",
+        "NEVER STOP SMILING 🌷",
+        "LOVE YOU TO THE MOON 🌙"
+    ];
+
+    let popup = document.getElementById("lovePopup");
+
+    popup.innerHTML = messages[
+        Math.floor(Math.random() * messages.length)
+    ];
+
+    popup.classList.remove("show");
+    void popup.offsetWidth;
+    popup.classList.add("show");
+
+    // CONFETTI EXPLOSION
+    let emojis = ["🎀", "💗", "💕", "✨", "🌸"];
+
+    for (let i = 0; i < 60; i++) {
+        let confetti = document.createElement("div");
+
+        confetti.className = "confetti";
+        confetti.innerHTML =
+            emojis[Math.floor(Math.random() * emojis.length)];
+
+        confetti.style.left = Math.random() * 100 + "vw";
+        confetti.style.fontSize = "20px";
+        confetti.style.animationDuration =
+            (2 + Math.random() * 3) + "s";
+
+        document.body.appendChild(confetti);
+
+        setTimeout(() => confetti.remove(), 5000);
+    }
+}
+</script>
+
+<!-- LOVE BUTTON -->
+<button class="love-btn" onclick="showLove()">
+    CLICK FOR A SURPRISE 💗
+</button>
+
+<!-- POPUP MESSAGE -->
+<div id="lovePopup"></div>
+
+</body>
+</html>
